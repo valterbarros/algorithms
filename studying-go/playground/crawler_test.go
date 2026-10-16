@@ -133,7 +133,7 @@ func TestCrawler(t *testing.T) {
 
 		lines := strings.Split(str, "\n")
 
-		assert.Contains(t, str, "https://golang.org/pkg/os/")
+		assert.Contains(t, str, "https://golang.org/pkg/os/1")
 		assert.Contains(t, str, "https://golang.org/cmd")
 		assert.Contains(t, str, "https://golang.org/pkg/fmt")
 		assert.Equal(t, 5, len(lines))

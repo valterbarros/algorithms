@@ -1,4 +1,0 @@
-// this file enables workspace for go
-go 1.26.1
-
-use .

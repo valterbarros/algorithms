@@ -17,6 +17,8 @@
     - A amazing guided tour through go from original maintainers
   - [Tech packages documentation](https://pkg.go.dev)
     - A low level documentation about each go package 
+  - [Tutorial: Developing a RESTful API with Go and Gin](https://go.dev/doc/tutorial/web-service-gin)
+    - Creating a restful api
 [Go blog](https://go.dev/blog/)
   - Go official blog with cool material about go
 [Go cookbook](https://go-cookbook.com/)
