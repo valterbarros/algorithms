@@ -6,7 +6,7 @@ import "fmt"
 func testingDefer() int {
 	// defer is used to run that as last function
 	// If run many defer functions, they will be stacked and runned in reverse order
-	defer func() {	
+	defer func() {
 		fmt.Println("\ndefer fn, use it to clear data")
 	}()
 	return 1
@@ -100,6 +100,8 @@ func (ff FunctionsType) Run() {
 	// ### Panic and recover
 
 	// In some manner it is similar to try...catch, defer + recover is basically a catch
+	// [update] it is not a good practice to use recover in cases when error is returned as a normal value
+	// like `_, err := os.ReadFile` in those cases is better to use just `if err != nil` check
 
 	// It will cause a panic
 
