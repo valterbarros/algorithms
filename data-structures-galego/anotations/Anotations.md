@@ -8,7 +8,9 @@ Fala sobre escalabilidade e não sobre desempenho
 - Complexidade temporal: tem a ver com tempo de acordo com o input
 - Complexidade espacial: Tem a ver com quanto de memoria o algoritimo usa.
 - O(1) tempo constante ou memoria constante examplo pegar o primeiro elemento de um array
+- O (log n) geralmente o binary search o tempo não cresce na mesma intensidade do input ele faz um crescimento logaritimico
 - O(n log n) geralmente merge sorte e divide conquer
+  - Uma basica explicação é que ele percorre todos os itens em O(log n), e a profundidade que vai dividindo os arrays em sub array é O(log n)
 - O(n) escala exatamente na proporção que o input aumenta
 - O(n^2) for encadeado
 
@@ -61,10 +63,6 @@ No rust ele precisa saber exatamente qual o tamanho devem ter os arrays, para fa
 #### Exponential Search
 - Utiliza a binary search para fazer a busca apos encontrar o range
 
-#### Hashmap
-
-- 
-
 ---
 
 #### Linked Lists
@@ -79,14 +77,21 @@ No rust ele precisa saber exatamente qual o tamanho devem ter os arrays, para fa
 
 - usa FIFO first in first out
 - Utiliza geralmente uma linkedlist
+- Por baixo em python segundo o cpython a queue usa uma dequeu que usa double linked list
+
+#### DeQueue
+- Pode remover os itens tanto do inicio quanto do fim
 
 ---
 
 #### Hashmap
 
-- tem a complexidade O(1)
-- load factor 70%
+- Tem a complexidade O(1)
+- Load factor 70%
+  - Ao atingir essa capacidade precisa duplicar a capacidade
+- A chave geralmente vai ser um md5 ou sha-256
 - collisions
+  - Precisa criar um subarray e colocar no espaço pra guardar varios itens ao inves de apenas um
 
 ---
 
@@ -320,8 +325,7 @@ Postorder traversal
 
 BFS - breath first seach
 
-- Basicamente faz uma busca por nivel ao inves de por pr
-    }ofundidade, e vai visitando cada item
+- Basicamente faz uma busca por nivel ao inves de por profundidade, e vai visitando cada item
 - Para isso é usado um deque()
 - Pega o root, dai verifica left e right dele e assim por diante
 
